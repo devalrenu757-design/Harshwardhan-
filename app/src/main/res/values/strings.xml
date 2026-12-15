@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Falcon AI</string>
+    <string name="app_tagline">Falcon means focus and perfection</string>
+
+    <!-- Mode titles -->
+    <string name="mode_general">General</string>
+    <string name="mode_nature">Nature</string>
+    <string name="mode_doctor">Doctor</string>
+    <string name="mode_workspace">Workspace</string>
+    <string name="mode_animate">Animate</string>
+
+    <!-- Mode descriptions -->
+    <string name="mode_general_subtitle">Instant analysis &amp; general knowledge</string>
+    <string name="mode_nature_subtitle">Facts &amp; plant, animal, or bird care</string>
+    <string name="mode_doctor_subtitle">Care guidance &amp; medicine insights</string>
+    <string name="mode_workspace_subtitle">Build interactive apps effortlessly</string>
+    <string name="mode_animate_subtitle">Create smooth animations with ease</string>
+
+    <!-- Common UI -->
+    <string name="action_send">Send</string>
+    <string name="action_attach_photo">Attach photo</string>
+    <string name="action_remove_photo">Remove photo</string>
+    <string name="action_clear_chat">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_toggle_theme">Toggle dark or light theme</string>
+    <string name="status_analyzing">Falcon is analyzing…</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- General Mode -->
+    <string name="general_hint">Ask any question or general knowledge topic…</string>
+    <string name="general_empty_title">Focus &amp; Precision Knowledge</string>
+    <string name="general_empty_body">Ask anything from science and history to math, strategy, or daily curiosities. Attach a photo if you want visual analysis.</string>
+
+    <!-- Nature Mode -->
+    <string name="nature_tab_diagnose">Diagnose Issue</string>
+    <string name="nature_tab_facts">Nature Facts</string>
+    <string name="nature_hint_diagnose">Describe symptoms or upload a photo of a plant, animal, or bird…</string>
+    <string name="nature_hint_facts">Ask for facts about any plant, animal, bird, or ecosystem…</string>
+    <string name="nature_empty_title">Nature &amp; Bio-Care</string>
+    <string name="nature_empty_body">Identify diseases, pests, and health issues in plants, animals, or birds—or explore fascinating facts about the natural world.</string>
+
+    <!-- Doctor Mode -->
+    <string name="doctor_disclaimer">Informational guidance only — not a medical diagnosis. Seek urgent care for severe or emergency symptoms, and consult a doctor before starting medication.</string>
+    <string name="doctor_hint">Describe symptoms, condition, or ask about care &amp; medicines…</string>
+    <string name="doctor_empty_title">Health &amp; Recovery Guide</string>
+    <string name="doctor_empty_body">Describe a symptom or illness to get structured care steps, OTC and doctor-discussed medicine options, and red-flag warning signs.</string>
+
+    <!-- Workspace Mode -->
+    <string name="workspace_hint">Describe the app you want to build (e.g. Habit Tracker, Quiz, Budget)…</string>
+    <string name="workspace_build_button">Build App</string>
+    <string name="workspace_tab_preview">Live Preview</string>
+    <string name="workspace_tab_code">Kotlin Code</string>
+    <string name="workspace_empty_title">Falcon App Workspace</string>
+    <string name="workspace_empty_body">Describe any app idea and Falcon AI will design its screens, interactive controls, and clean Jetpack Compose source code.</string>
+
+    <!-- Animate Mode -->
+    <string name="animate_hint">Describe an animation (e.g. Soaring falcon at sunset, Solar orbit)…</string>
+    <string name="animate_generate_button">Generate</string>
+    <string name="animate_play">Play</string>
+    <string name="animate_pause">Pause</string>
+    <string name="animate_reset">Reset</string>
+    <string name="animate_add_shape">Add Shape</string>
+    <string name="animate_save">Save</string>
+</resources>

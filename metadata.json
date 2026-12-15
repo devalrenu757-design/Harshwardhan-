@@ -1,0 +1,6 @@
+{
+  "name": "Falcon AI",
+  "description": "Falcon means focus and perfection",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
